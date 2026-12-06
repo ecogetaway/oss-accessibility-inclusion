@@ -160,16 +160,15 @@ language note in the [README](README.md).
 
 ## Reporting
 
-Report to **[Sanjay C.]** at **[ecogetaway@gmail.com]**.
+Report to **Sanjay C.** at **ecogetaway@gmail.com**.
 
-If your report concerns that person, or you would simply rather not go to them,
-report to **[Anirudh Raghavendra]** at **[apslwork2025@gmail.com]** instead.
-
-**A limit we should state plainly:** this is a small project. If a report concerns
-both maintainers, we have no internal route that would be fair to you. If that
-happens, we would encourage you to raise it publicly or with a trusted third party,
-and we will not treat doing so as a hostile act. We would rather name this gap than
-imply a process we do not have.
+**A limit we should state plainly:** this is a small project, and reports go to one
+person. If your report concerns that person, or you would simply rather not go to
+them, we have no internal route that would be fair to you. You can report the
+behaviour to GitHub, which enforces its own Community Guidelines on this repository
+([report abuse](https://github.com/contact/report-abuse)), or raise it publicly or
+with a trusted third party. We will not treat doing so as a hostile act. We would
+rather name this gap than imply a process we do not have.
 
 **How to report.** However suits you — email, a direct message, or a private note.
 There is no form and no required format. You do not need to quote this document, cite
