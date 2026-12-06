@@ -14,6 +14,8 @@ authors:
 repository-code: "https://github.com/ecogetaway/oss-accessibility-inclusion"
 url: "https://oss-infrastructure-initiative.netlify.app/accessibility-contribution-review"
 license: Apache-2.0
+version: 0.2.0
+date-released: 2026-12-06
 keywords:
   - accessibility
   - a11y
