@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+type: dataset
+title: "Open Source Accessibility Inclusion: how accessibility contributions are reviewed in practice"
+abstract: >-
+  Case studies of real accessibility pull requests in open-source projects,
+  scored against a published review rubric, together with reusable templates
+  (ACCESSIBILITY.md, issue and pull-request templates) for making accessibility
+  contributions reviewable.
+authors:
+  - given-names: Sanjay
+    family-names: C.
+    website: "https://ecogetaway.github.io/"
+repository-code: "https://github.com/ecogetaway/oss-accessibility-inclusion"
+url: "https://oss-infrastructure-initiative.netlify.app/accessibility-contribution-review"
+license: Apache-2.0
+keywords:
+  - accessibility
+  - a11y
+  - code review
+  - open-source governance
+  - WCAG
+  - assistive technology
+  - case studies
+references:
+  - type: blog
+    title: "Can your project actually review an accessibility contribution?"
+    authors:
+      - given-names: Sanjay
+        family-names: C.
+    publisher:
+      name: "Bootcamp"
+    url: "https://medium.com/design-bootcamp/can-your-project-actually-review-an-accessibility-contribution-15d055e24eb1"
+    year: 2026
+    month: 8
