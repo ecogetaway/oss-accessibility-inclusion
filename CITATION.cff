@@ -11,6 +11,14 @@ authors:
   - given-names: Sanjay
     family-names: C.
     website: "https://ecogetaway.github.io/"
+doi: 10.5281/zenodo.24896418
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24896418
+    description: "All versions (concept DOI), archived on Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.24896419
+    description: "Version 0.2.0"
 repository-code: "https://github.com/ecogetaway/oss-accessibility-inclusion"
 url: "https://oss-infrastructure-initiative.netlify.app/accessibility-contribution-review"
 license: Apache-2.0

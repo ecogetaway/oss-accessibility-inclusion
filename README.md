@@ -1,5 +1,7 @@
 # Open Source Accessibility Inclusion
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24896418.svg)](https://doi.org/10.5281/zenodo.24896418)
+
 Open source has standardized infrastructure for code contribution, but no equivalent infrastructure for accessibility contribution.
 
 This repository investigates whether accessibility inclusion is a missing infrastructure layer in open source — and documents how accessibility pull requests are actually reviewed in practice.
@@ -13,6 +15,8 @@ This is a companion project to [oss-language-inclusion](https://github.com/ecoge
 **Overview and related work:** the [Accessibility contribution review workstream page](https://oss-infrastructure-initiative.netlify.app/accessibility-contribution-review) on the OSS Infrastructure Initiative site, alongside the [other workstreams](https://oss-infrastructure-initiative.netlify.app/). How the research is done: [method and evidence rules](https://ecogetaway.github.io/method.html).
 
 _Status as of 4 August 2026: seven scored case studies, a review rubric, and a draft a11y-signals.yml. All seven re-verified three times — API on 27 July, live pages on 29 July, and every diff, commit and linked issue on 4 August; five scores changed in total and several cross-case patterns were corrected or extended._
+
+**How to cite:** use GitHub's "Cite this repository" button, or cite the archived release on Zenodo: [doi:10.5281/zenodo.24896418](https://doi.org/10.5281/zenodo.24896418) (all versions; v0.2.0 is [doi:10.5281/zenodo.24896419](https://doi.org/10.5281/zenodo.24896419)).
 
 **New here?** Start with [The Seven PRs, Explained](seven-prs-explained.md) — a five-minute plain-language walkthrough of what we found and why it matters.
 
