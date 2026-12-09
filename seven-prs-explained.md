@@ -2,7 +2,7 @@
 
 A plain-language walkthrough of the seven accessibility pull requests scored in this repo. If you want the full evidence and per-criterion reasoning, each case study is linked from [`case-studies/`](case-studies/). This page is the five-minute version.
 
-All seven were verified twice against primary sources — once via the GitHub API and once against the live pull request pages. That found two of our own characterisations inaccurate and two of our own scores wrong; every correction is recorded in the affected case study. The scores below are the corrected ones.
+All seven were verified three times against primary sources — via the GitHub API, against the live pull request pages, and against every diff, commit and linked issue or discussion. Those passes corrected several of our own characterisations and changed five of our own scores; every correction is recorded in the affected case study. The scores below are the corrected ones.
 
 ---
 
@@ -28,9 +28,9 @@ Each scores 0 to 2, for twelve points in total. Ten and above looks like a matur
 | --- | --- | --- | --- |
 | #48572 | MUI | One Backspace deleted three items, but only for VoiceOver users | 9/12 |
 | #324192 | VS Code | Warning text too faint to read in the light theme | 8/12 |
+| #42500 | Bootstrap | Six-box one-time-password field read aloud as six separate fields | 7/12 |
 | #42524 | Bootstrap | Fixing the OTP field broke it again, then broke it on iPad | 7/12 |
 | #42539 | Bootstrap | Screen readers announced a field's value before its name | 6/12 |
-| #42500 | Bootstrap | Six-box one-time-password field read aloud as six separate fields | 6/12 |
 | #41607 | Bootstrap | Modals had a phantom stop in the keyboard tab order | 4/12 |
 | #35321 | Storybook | Pages always claimed to be in English, whatever language they were in | 4/12 |
 
@@ -54,13 +54,23 @@ Each scores 0 to 2, for twelve points in total. Ten and above looks like a matur
 
 **Why it scores well anyway.** Because good intake does real work. By the time a developer saw it, the affected users, the standard, the target number and the verification requirement were already written down.
 
-**The catch, and it is a big one.** The issue carried an explicit instruction: only the accessibility tester may close this bug, after verification. That did not happen. A colleague asked the pull request author whether it could be closed, and then closed it as completed. The verification label arrived a week later, from a third person, attached to the comment "Looks good now" — with no measured ratio anywhere in the record. Closed first, verified after, by neither the named role nor in the stated order.
+**The catch, and it is a big one.** The issue carried an explicit instruction: only the accessibility tester may close this bug, after verification. That did not happen. A colleague asked the pull request author whether it could be closed, and then closed it as completed. The verification label arrived roughly three weeks later, from a third person, attached to the comment "Looks good now" — with no measured ratio anywhere in the record. Closed first, verified after, by neither the named role nor in the stated order.
 
 This case originally scored 11 out of 12 in our own write-up, as the corpus exemplar. Checking what actually happened to its one decisive control is what brought it down to 8 — and produced a better finding than the one it replaced.
 
+## Bootstrap #42500 — 7 out of 12
+
+**What broke.** Bootstrap's one-time-password field rendered as six separate boxes, one per digit. A screen reader announced six separate fields, and password managers could not autofill into them.
+
+**What happened.** A maintainer rewrote it as a single real input with decorative boxes drawn over it, reasoned explicitly about two accessibility standards and anchored four in the rewritten documentation, and merged it fourteen hours later.
+
+**Why the middle score.** The reasoning is the best in the corpus. What is missing is verification: the testing section lists 1,049 passing automated tests, clean linting and a successful build — and no assistive technology at all. Nobody opened a screen reader. Nobody reviewed it, because the author merged their own change. What lifts it to 7 is a clear outcome: the person who raised the original concern was pointed to the fix, replied to confirm it, and marked the answer accepted.
+
+**The catch.** Seven days later the same maintainer had to open #42524 to fix two interaction defects this change had shipped. This is the only place in the corpus where the cost of a missing review is visible rather than hypothetical. The concern had originally been raised by someone who said upfront that they were not an assistive-technology expert — and nobody more qualified ever appeared.
+
 ## Bootstrap #42524 — 7 out of 12
 
-**What broke.** This one exists because an earlier fix was merged without review. Bootstrap's one-time-password field had been rewritten to be more accessible (see #42500 below); the rewrite shipped two defects that, in the maintainer's own words, were "reported after merge" — you could not click a box to focus it, and retyping a digit shoved the others along.
+**What broke.** This one exists because an earlier fix was merged without review. Bootstrap's one-time-password field had been rewritten to be more accessible (see #42500 above); the rewrite shipped two defects that, in the maintainer's own words, were "reported after merge" — you could not click a box to focus it, and retyping a digit shoved the others along.
 
 **What happened next is the interesting part.** The fix for those defects introduced a third. An outside contributor tested the preview build on two iPadOS beta versions and found that tapping the field raised the on-screen keyboard and then dismissed it within a split second — making the component unusable on touch devices, in a component whose entire purpose was accessibility. The maintainer diagnosed it publicly, pushed a fix, and then wrote: *"Could you re-test on iPadOS 26/27 once the preview rebuilds? I don't have a device to confirm the keyboard now stays up."* The contributor re-tested and confirmed it the next day.
 
@@ -77,16 +87,6 @@ This case originally scored 11 out of 12 in our own write-up, as the corpus exem
 **Why the middle score.** The user impact is described precisely and the affected technology is named. But no standard is cited, nobody re-tested with a screen reader before it shipped, and there were zero reviews of any kind — despite a code-owner rule formally requesting one.
 
 **The catch.** It merged into an unreleased development branch. The person who reported it was running a released version, and roughly fourteen and a half months after filing, still has the bug — while the issue is closed as "completed", with no comment written to them. The technique used in the fix had also been proposed by a community member in the issue thread over a year earlier.
-
-## Bootstrap #42500 — 6 out of 12
-
-**What broke.** Bootstrap's one-time-password field rendered as six separate boxes, one per digit. A screen reader announced six separate fields, and password managers could not autofill into them.
-
-**What happened.** A maintainer rewrote it as a single real input with decorative boxes drawn over it, reasoned explicitly about two accessibility standards and anchored four in the rewritten documentation, and merged it fourteen hours later.
-
-**Why the middle score.** The reasoning is the best in the corpus. What is missing is verification: the testing section lists 1,049 passing automated tests, clean linting and a successful build — and no assistive technology at all. Nobody opened a screen reader. Nobody reviewed it, because the author merged their own change.
-
-**The catch.** Seven days later the same maintainer had to open #42524 to fix two interaction defects this change had shipped. This is the only place in the corpus where the cost of a missing review is visible rather than hypothetical. The concern had originally been raised by someone who said upfront that they were not an assistive-technology expert — and nobody more qualified ever appeared.
 
 ## Bootstrap #41607 — 4 out of 12
 
@@ -117,7 +117,7 @@ Seven cases can suggest mechanisms, not rates. These are claims that these failu
 
 **Nothing reached the mature band.** Scores run 9 down to 4, across four well-resourced projects. That ceiling is the headline finding, and it is harder to dismiss than a mixed scoreboard would be.
 
-**Verification separates the corpus; standards citation does not.** The case with the best standards reasoning scored 6 and shipped defects within a week. The case citing no standard at all scored 9, because someone opened it with a screen reader first.
+**Verification separates the corpus; standards citation does not.** The case with the best standards reasoning scored 7 and shipped defects within a week. The case citing no standard at all scored 9, because someone opened it with a screen reader first.
 
 **Self-merge is the norm, not the exception.** Six of the six merged pull requests were merged by their own author. Two went further and self-certified — one applying its own "QA passed" label, the other enabling automatic merge before any review existed. The only case not self-merged is the one that was never merged at all.
 
@@ -127,15 +127,15 @@ Seven cases can suggest mechanisms, not rates. These are claims that these failu
 
 **Who opened the pull request predicted whether it was reviewed.** Maintainer-authored fixes merged within a day and a half, unreviewed. The single outside contributor's fix was labelled correctly within hours and then waited eleven months for any response.
 
-**Code-owner review requests went unanswered.** Five requests routed to a team via CODEOWNERS produced nothing at all. The one request sent to two named individuals got a response — including the only assistive-technology verification in the corpus. One instance, so a hypothesis rather than a finding, but a cheap one to test: naming a person may work where pinging a team does not.
+**Code-owner review requests went unanswered.** Four review requests routed to a team via CODEOWNERS, all in Bootstrap, produced nothing at all. Requests sent to named individuals were answered once — on MUI, including the only assistive-technology verification in the corpus — and went unanswered once, on Storybook. Too few to call a finding, but a cheap hypothesis to test: naming a person may work where pinging a team does not.
 
-**Merging is not shipping.** All three Bootstrap cases leave users of every released version with nothing: two fixes exist only in an unreleased branch, and the third was refused because that branch supersedes it. A rubric that stops at the merge event overstates how many of these defects were actually fixed for anybody.
+**Merging is not shipping.** All four Bootstrap cases leave users of every released version with nothing: three fixes exist only in an unreleased branch, and the fourth was closed because that branch supersedes it. (The MUI, Storybook and VS Code fixes did ship.) A rubric that stops at the merge event overstates how many of these defects were actually fixed for anybody.
 
 ### Honest limits
 
 Seven pull requests is a documented method, not a statistical claim. They are recent, they are all in the JavaScript ecosystem, and they were selected because they were findable and readable — not at random. A different seven could tell a different story.
 
-That is rather the point of publishing the rubric and the scores together. Anyone can disagree with a specific score — two of ours have already moved, and the criterion behind them was rebuilt because the corpus showed we were applying it inconsistently. Anyone can apply the same six questions to their own project's history and see what comes back. If you do, we would like to see it.
+That is rather the point of publishing the rubric and the scores together. Anyone can disagree with a specific score — five of ours have already moved, and the criterion behind several of them was rebuilt because the corpus showed we were applying it inconsistently. Anyone can apply the same six questions to their own project's history and see what comes back. If you do, we would like to see it.
 
 ---
 
