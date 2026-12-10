@@ -1,0 +1,43 @@
+# Invented example for Nimbus. Not a real repository.
+# Replace names, addresses, and true/false values before use.
+# Field names match a11y-signals schema 0.1.
+
+schema_version: "0.1"
+
+project:
+  name: "nimbus-example/nimbus"
+  repo_url: "https://example.com/nimbus"
+
+conformance_target: "WCAG 2.2 AA"
+
+accessibility_statement_url: "https://example.com/nimbus/ACCESSIBILITY.md"
+
+review_capacity:
+  # Does a maintainer have hands-on assistive-technology experience and
+  # review accessibility pull requests on that basis?
+  # Meera can run VoiceOver and NVDA for a check. She does not use a
+  # screen reader every day. For this example the answer is no.
+  has_at_experienced_reviewer: false
+  reviewers:
+    - github_handle: "your-reviewer"   # Meera, in the example story
+      assistive_technologies: ["VoiceOver", "NVDA"]
+  response_time_target_days: 14
+
+at_test_matrix:
+  - technology: "NVDA"
+    platform: "Windows + Firefox"
+    maintained: true
+  - technology: "VoiceOver"
+    platform: "iOS + Safari"
+    maintained: true
+  # No Android device. TalkBack is omitted on purpose.
+  # Add a row only when someone can run that setup.
+
+contribution_pathway:
+  issue_template_url: ".github/ISSUE_TEMPLATE/accessibility.yml"
+  pr_template_url: ".github/PULL_REQUEST_TEMPLATE/accessibility.md"
+  contributing_guide_url: "CONTRIBUTING.md"
+  requires_wcag_mapping: true
+  requires_at_verification: true
+
+last_reviewed: "2026-12-10"
