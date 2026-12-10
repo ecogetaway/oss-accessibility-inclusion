@@ -2,7 +2,7 @@
 
 A plain-language walkthrough of the seven accessibility pull requests scored in this repo. If you want the full evidence and per-criterion reasoning, each case study is linked from [`case-studies/`](case-studies/). This page is the five-minute version.
 
-All seven were verified three times against primary sources — via the GitHub API, against the live pull request pages, and against every diff, commit and linked issue or discussion. Those passes corrected several of our own characterisations and changed five of our own scores; every correction is recorded in the affected case study. The scores below are the corrected ones.
+All seven were verified three times against primary sources — via the GitHub API, against the live pull request pages, and against every diff, commit and linked issue or discussion. Those passes corrected several of our own characterisations and changed four of our own scores; every correction is recorded in the affected case study. The scores below are the corrected ones.
 
 ---
 
@@ -92,7 +92,7 @@ This case originally scored 11 out of 12 in our own write-up, as the corpus exem
 
 **What broke.** Bootstrap's modal dialogs put an invisible stop in the keyboard tab sequence — press Tab and you would land on nothing before reaching the close button. Trivial to ignore with a mouse; genuinely confusing if the keyboard is how you navigate. It was a regression: a user identified the exact patch release that introduced it, and the last version that worked.
 
-**What happened.** A community contributor — not a maintainer — submitted a fix with a test. A maintainer labelled it `accessibility` within hours. It then received no review of any kind for about eleven months, and was finally closed, not because it was wrong, but because a rewrite had replaced that code entirely.
+**What happened.** A community contributor — not a maintainer — submitted a fix and updated the existing test to match. A maintainer labelled it `accessibility` within hours. It then received no review of any kind for about eleven months, and was finally closed, not because it was wrong, but because a rewrite had replaced that code entirely.
 
 **Why it scores lowest.** Nobody ever evaluated it. There is exactly one comment on the pull request: the closing note, eleven months later, which never addresses whether the original defect still exists in the new implementation.
 
@@ -135,7 +135,7 @@ Seven cases can suggest mechanisms, not rates. These are claims that these failu
 
 Seven pull requests is a documented method, not a statistical claim. They are recent, they are all in the JavaScript ecosystem, and they were selected because they were findable and readable — not at random. A different seven could tell a different story.
 
-That is rather the point of publishing the rubric and the scores together. Anyone can disagree with a specific score — five of ours have already moved, and the criterion behind several of them was rebuilt because the corpus showed we were applying it inconsistently. Anyone can apply the same six questions to their own project's history and see what comes back. If you do, we would like to see it.
+That is rather the point of publishing the rubric and the scores together. Anyone can disagree with a specific score — four of ours have already moved, and the criterion behind several of them was rebuilt because the corpus showed we were applying it inconsistently. Anyone can apply the same six questions to their own project's history and see what comes back. If you do, we would like to see it.
 
 ---
 

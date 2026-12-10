@@ -1,6 +1,6 @@
 # Signals v0.2 — Patterns Across Seven Case Studies
 
-Synthesized from seven case studies scored against [`review-rubric.md`](../review-rubric.md). Supersedes v0.1, which covered six. Every case was re-verified against its live GitHub page on 2026-07-29 (four scores changed and one pattern was inverted outright), and again on 2026-08-04 against the GitHub API and every diff, which changed one further score and corrected two patterns. What changed and why is recorded in each case study's Verification section.
+Synthesized from seven case studies scored against [`review-rubric.md`](../review-rubric.md). Supersedes v0.1, which covered six. Every case was re-verified against its live GitHub page on 2026-07-29 (three scores changed and one pattern was inverted outright), and again on 2026-08-04 against the GitHub API and every diff, which changed one further score and corrected two patterns. What changed and why is recorded in each case study's Verification section.
 
 ## Scores at a glance
 
@@ -89,7 +89,7 @@ Storybook, MUI and VS Code all shipped. So the pattern is project-specific rathe
 
 All seven PRs and their linked issues re-verified against live GitHub pages on 2026-07-29, following an earlier API-based re-verification on 2026-07-27, and re-verified a third time on 2026-08-04 against the GitHub API and every PR's Files-changed and Commits tabs, plus every linked issue and discussion.
 
-Score changes, 2026-07-29: VS Code #324192 from 11/12 to 8/12; MUI #48572 from 10/12 to 9/12; Bootstrap #42524 added at 7/12. Rubric change: criterion 3 was renamed *Verification evidence* and given explicit bands, after #42524 exposed that it scored device verification below weaker AT evidence.
+Score changes, 2026-07-29: VS Code #324192 from 11/12 to 8/12; MUI #48572 from 10/12 to 9/12; Bootstrap #42524 from its first-draft 6/12 to 7/12, the score it was added at. Rubric change: criterion 3 was renamed *Verification evidence* and given explicit bands, after #42524 exposed that it scored device verification below weaker AT evidence.
 
 Score changes, 2026-08-04: Bootstrap #42500 from 6/12 to 7/12, after the originating discussion was found to have been answered and the reporter's confirmation credited under Outcome clarity.
 
