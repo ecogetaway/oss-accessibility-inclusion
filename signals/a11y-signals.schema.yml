@@ -27,8 +27,9 @@ accessibility_statement_url: "https://github.com/org/repo/blob/main/ACCESSIBILIT
 review_capacity:
   # Does at least one maintainer have hands-on assistive-technology experience
   # and actually review accessibility PRs on that basis? Case-study evidence in
-  # this repo (see ../case-studies/) shows this is the single strongest
-  # predictor of review quality — more than a WCAG citation.
+  # this repo (see ../case-studies/) shows this is the clearest difference
+  # between better- and worse-reviewed pull requests in the seven cases —
+  # more than a WCAG citation.
   has_at_experienced_reviewer: false
 
   # Named maintainers willing to be @-mentioned on accessibility issues/PRs.

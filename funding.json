@@ -1,0 +1,68 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Sanjay Chari",
+    "email": "ecogetaway@gmail.com",
+    "phone": "",
+    "description": "Sanjay Chari, Bengaluru, India. I run the OSS Infrastructure Initiative, an independent, not-for-profit, evidence-first research and tooling effort on gaps in open-source contribution (internationalisation and accessibility). It is not a registered entity, and I am its only maintainer.\n\nPublic record (all linked from my portfolio):\n- Published in external outlets: CACM Blog (May 2026), DevOps.com (June 2026), Design Bootcamp/Medium (Aug 2026).\n- Three Hindi localisation pull requests merged upstream: Open WebUI #23745, openstatus #2193, listmonk #3205.\n- Two Python tools on PyPI: i18n-security-lint, readme-ci.\n- Apache-2.0 repositories with a Zenodo DOI.\n\nHonest context: my public open-source work in this record dates from 2026. Before that I spent 30+ years in capital-markets technology and programme management, not in FOSS. I am not an accessibility specialist; the budget below pays advisers who use assistive technology daily to test and correct my work.",
+    "webpageUrl": {
+      "url": "https://ecogetaway.github.io/",
+      "wellKnown": ""
+    }
+  },
+  "projects": [
+    {
+      "guid": "oss-accessibility-inclusion",
+      "name": "a11y-signals: verifiable accessibility review for open source",
+      "description": "Open-source projects have mature tooling to review code and almost none to say whether they can review accessibility. This project publishes that missing layer, openly, and already exists as public artefacts (not a proposal):\n\n- Review rubric: six criteria, 0-2 each, 12 points. https://github.com/ecogetaway/oss-accessibility-inclusion/blob/main/review-rubric.md\n- Seven scored case studies of real accessibility pull requests (Bootstrap x4, MUI, VS Code, Storybook): scores 4 to 9 out of 12, none in the 10-12 band; each re-verified three times. https://github.com/ecogetaway/oss-accessibility-inclusion/blob/main/case-studies/README.md\n- Draft a11y-signals.yml schema (v0.1): a machine-readable file, like CODEOWNERS, declaring a project's accessibility target, review capacity and assistive-technology test matrix; two worked examples. https://github.com/ecogetaway/oss-accessibility-inclusion/blob/main/signals/a11y-signals.schema.yml\n- Templates (accessibility PR and issue templates, ACCESSIBILITY.md, CONTRIBUTING section), a cross-case pattern note, plain-language guides, Zenodo DOI.\n\nStage, stated plainly: pre-adoption. The validator is not built, no project has adopted the file, there are no partners, and the repo has 3 stars and 1 fork (14 Dec 2026). The seven case studies are non-Indian projects; the grant would extend the corpus to Indian-origin projects.\n\nWhat a grant would fund: (1) a validator and GitHub Action for a11y-signals.yml; (2) rubric v1.0, revised with paid advisers who use assistive technology; (3) ten more scored case studies, at least half from Indian-origin projects, with an independent second scorer. Milestones and budget are in the funding plan. Application notes: https://github.com/ecogetaway/oss-accessibility-inclusion/blob/main/docs/foss-united-application.md",
+      "webpageUrl": {
+        "url": "https://github.com/ecogetaway/oss-accessibility-inclusion/blob/main/docs/foss-united-application.md",
+        "wellKnown": "https://github.com/ecogetaway/oss-accessibility-inclusion/blob/main/.well-known/funding-manifest-urls"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/ecogetaway/oss-accessibility-inclusion",
+        "wellKnown": "https://github.com/ecogetaway/oss-accessibility-inclusion/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "accessibility",
+        "a11y",
+        "developer-tools",
+        "software-engineering",
+        "user-experience",
+        "documentation",
+        "research",
+        "open-source-governance"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "bank-india",
+        "type": "bank",
+        "address": "",
+        "description": "Bank transfer in INR to the applicant's account in India. Details shared privately with FOSS United on request."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "core-12-months",
+        "status": "active",
+        "name": "Core: validator, Action, rubric v1.0, Indian case studies",
+        "description": "Ask: INR 6,00,000, one-time, over 12 months, paid in 4 milestone tranches of INR 1,50,000. Scope: validator and GitHub Action; rubric v1.0 with paid assistive-technology advisers; ten new scored case studies (at least five Indian-origin projects, subject to qualifying pull requests existing).\nMilestones (months from award): M1 (m3) validator v0.1 published, advisers engaged, 3 case studies. M2 (m6) GitHub Action released and tested on 5 real public repo files, rubric v1.0-rc, 6 case studies. M3 (m9) rubric v1.0 with credited adviser changelog, 8 case studies. M4 (m12) 10 case studies, schema updated to match the validator, public final report including what failed. One community post or talk per quarter.\nBudget: maintainer stipend (full-time, modest cost-offset of INR 25,000/month, self-funding the remainder) 3,00,000; assistive-technology advisers (3 x 20 h x INR 2,000) 1,20,000; independent second scorer (10 x INR 5,000) 50,000; test devices and software 40,000; community engagement 40,000; contingency and tax buffer 50,000.\nOut of scope: standards-body proposal, multi-project pilot programme, field study, any commercial audit service.",
+        "amount": 600000,
+        "currency": "INR",
+        "frequency": "one-time",
+        "channels": [
+          "bank-india"
+        ]
+      }
+    ]
+  }
+}
