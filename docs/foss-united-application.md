@@ -1,6 +1,6 @@
 # FOSS United grant application notes: a11y-signals
 
-Applicant: Sanjay Chari (Bengaluru, India), sole maintainer, OSS Infrastructure Initiative. Prepared 14 Dec 2026 and finalised 23 Dec 2026 against repository commit 59fe870 (10 Dec 2026). This page answers the questions in the FOSS United grants thesis (https://fossunited.org/grants/thesis). Facts link to their source. Where something is my judgement rather than a checked fact, it says so.
+Applicant: Sanjay C. (Bengaluru, India), sole maintainer, OSS Infrastructure Initiative. Prepared 14 Dec 2026 and finalised 23 Dec 2026 against repository commit 59fe870 (10 Dec 2026). This page answers the questions in the FOSS United grants thesis (https://fossunited.org/grants/thesis). Facts link to their source. Where something is my judgement rather than a checked fact, it says so.
 
 ## What already exists (permalinks, commit 59fe870)
 
