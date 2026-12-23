@@ -4,10 +4,10 @@
   "entity": {
     "type": "individual",
     "role": "owner",
-    "name": "Sanjay Chari",
+    "name": "Sanjay C.",
     "email": "ecogetaway@gmail.com",
     "phone": "",
-    "description": "Sanjay Chari, Bengaluru, India. I run the OSS Infrastructure Initiative, an independent, not-for-profit, evidence-first research and tooling effort on gaps in open-source contribution (internationalisation and accessibility). It is not a registered entity, and I am its only maintainer.\n\nPublic record (all linked from my portfolio):\n- Published in external outlets: CACM Blog (May 2026), DevOps.com (June 2026), Design Bootcamp/Medium (Aug 2026).\n- Three Hindi localisation pull requests merged upstream: Open WebUI #23745, openstatus #2193, listmonk #3205.\n- Two Python tools on PyPI: i18n-security-lint, readme-ci.\n- Apache-2.0 repositories with a Zenodo DOI.\n\nHonest context: my public open-source work in this record dates from 2026. Before that I spent 30+ years in capital-markets technology and programme management, not in FOSS. I am not an accessibility specialist; the budget below pays advisers who use assistive technology daily to test and correct my work.",
+    "description": "Sanjay C., Bengaluru, India. I run the OSS Infrastructure Initiative, an independent, not-for-profit, evidence-first research and tooling effort on gaps in open-source contribution (internationalisation and accessibility). It is not a registered entity, and I am its only maintainer.\n\nPublic record (all linked from my portfolio):\n- Published in external outlets: CACM Blog (May 2026), DevOps.com (June 2026), Design Bootcamp/Medium (Aug 2026).\n- Three Hindi localisation pull requests merged upstream: Open WebUI #23745, openstatus #2193, listmonk #3205.\n- Two Python tools on PyPI: i18n-security-lint, readme-ci.\n- Apache-2.0 repositories with a Zenodo DOI.\n\nHonest context: my public open-source work in this record dates from 2026. Before that I spent 30+ years in capital-markets technology and programme management, not in FOSS. I am not an accessibility specialist; the budget below pays advisers who use assistive technology daily to test and correct my work.",
     "webpageUrl": {
       "url": "https://ecogetaway.github.io/",
       "wellKnown": ""
