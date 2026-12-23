@@ -54,4 +54,29 @@ Seven pull requests are a convenience sample scored by one rater, so the finding
 
 ## What the grant would pay for
 
-See the funding plan in the funding.json manifest: validator and GitHub Action; rubric v1.0 with paid advisers; ten more scored case studies. Quarterly community engagement (a post or talk) is included. Out of scope: a standards-body proposal, a multi-project pilot programme, a field study, and any commercial audit service.
+**Ask:** INR 6,00,000, one-time, over 12 months, paid in 4 milestone tranches of INR 1,50,000 (full-time commitment).
+
+**Scope:** validator and GitHub Action for `a11y-signals.yml`; rubric v1.0 revised with paid assistive-technology advisers; ten new scored case studies (at least five Indian-origin projects, subject to qualifying pull requests existing); one community post or talk per quarter.
+
+### Milestones (months from award)
+
+| Milestone | Month | Tranche | Deliverables |
+| --- | --- | --- | --- |
+| M1 | Month 3 | INR 1,50,000 | Validator v0.1 published; assistive-technology advisers engaged; 3 new scored case studies |
+| M2 | Month 6 | INR 1,50,000 | GitHub Action released and tested on 5 real public repo files; rubric v1.0-rc; 6 case studies cumulative |
+| M3 | Month 9 | INR 1,50,000 | Rubric v1.0 published with credited adviser changelog; 8 case studies cumulative |
+| M4 | Month 12 | INR 1,50,000 | 10 case studies cumulative; schema updated to match validator; public final report including what failed |
+
+### Budget (INR 6,00,000 total)
+
+| Line item | Basis | Amount (INR) |
+| --- | --- | --- |
+| Maintainer stipend (full-time) | Modest cost-offset of INR 25,000/month x 12 (self-funding the remainder) | 3,00,000 |
+| Assistive-technology advisers | 3 advisers x 20 hours x INR 2,000/hour | 1,20,000 |
+| Independent second scorer | 10 case studies x INR 5,000 | 50,000 |
+| Test devices and software | Assistive-technology / device testing | 40,000 |
+| Community engagement | Quarterly posts, talks, or workshops | 40,000 |
+| Contingency and tax buffer | Buffer for taxes and unforeseen costs | 50,000 |
+| **Total** | | **6,00,000** |
+
+**Out of scope:** a standards-body proposal, a multi-project pilot programme, a field study, and any commercial audit service.
