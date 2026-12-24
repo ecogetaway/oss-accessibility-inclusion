@@ -54,7 +54,7 @@ Each scores 0 to 2, for twelve points in total. Ten and above looks like a matur
 
 **Why it scores well anyway.** Because good intake does real work. By the time a developer saw it, the affected users, the standard, the target number and the verification requirement were already written down.
 
-**The catch, and it is a big one.** The issue carried an explicit instruction: only the accessibility tester may close this bug, after verification. That did not happen. A colleague asked the pull request author whether it could be closed, and then closed it as completed. The verification label arrived roughly three weeks later, from a third person, attached to the comment "Looks good now" — with no measured ratio anywhere in the record. Closed first, verified after, by neither the named role nor in the stated order.
+**The catch, and it is a big one.** The issue carried an explicit instruction: only the accessibility tester may close this bug, after verification. That did not happen. A colleague asked the pull request author whether it could be closed, and closed it as completed at the same moment, three days after the merge. The verification label arrived a week after that, from a third person, with the comment "Looks good now" and a screenshot measuring 4.76 against the required 4.5. That is real evidence, but it came too late to inform the decision to close the issue. Closed first, verified after, by neither the named role nor in the stated order.
 
 This case originally scored 11 out of 12 in our own write-up, as the corpus exemplar. Checking what actually happened to its one decisive control is what brought it down to 8 — and produced a better finding than the one it replaced.
 
