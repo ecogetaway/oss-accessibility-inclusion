@@ -25,7 +25,7 @@ The [review rubric](../review-rubric.md) scores that decision, on the review, ou
 
 WCAG means the Web Content Accessibility Guidelines, from the W3C. A success criterion is one numbered rule, such as 4.1.2 Name, Role, Value. WCAG has three levels. A is the baseline. AA includes every A rule and adds more. AAA is stricter. A project names a level to say which bar it is aiming at.
 
-The seven case studies show the same gap. Bootstrap's one-time-password fix had the strongest written reasoning in the set and scored 7 out of 12. Nobody recorded a screen reader. The author merged it in about 13 and a half hours. Problems were reported within a week. The follow-up is the one case that scores 2 for verification: the maintainer had no iPad and asked someone who did to re-test. MUI scores highest, 9 out of 12. A reviewer used VoiceOver and left a short comment, with no version and no note of what they heard. An outside Bootstrap fix waited about eleven months with no review. Storybook's language fix had a careful automated review and an empty human approval. Nobody recorded a screen reader. In the VS Code case, the report said only the accessibility tester could close it. Someone else closed it the same day. A contrast reading arrived about three weeks later.
+The seven case studies show the same gap. Bootstrap's one-time-password fix had the strongest written reasoning in the set and scored 7 out of 12. Nobody recorded a screen reader. The author merged it in about 13 and a half hours. Problems were reported within a week. The follow-up is the one case that scores 2 for verification: the maintainer had no iPad and asked someone who did to re-test. MUI scores highest, 9 out of 12. A reviewer used VoiceOver and left a short comment, with no version and no note of what they heard. An outside Bootstrap fix waited about eleven months with no review. Storybook's language fix had a careful automated review and an empty human approval. Nobody recorded a screen reader. In the VS Code case, the report said only the accessibility tester could close it. Someone else closed it three days after the fix was merged. A contrast reading arrived a week after that.
 
 These files ask for the missing pieces in writing. A filled form, with nobody listening, is still a gap.
 
@@ -168,7 +168,7 @@ What you told them, including which version will contain the fix:
 
 Assistive technology means tools people use to operate a computer or phone. A keyboard-only user moves through the interface with the keyboard, often because a mouse is painful or impossible. They usually press Tab to move from control to control.
 
-The file is a public promise. It does not hold the merge button in place. In the VS Code case, a clear written rule was still bypassed the same day. What the file does give a contributor is a sentence they can point to when a report goes quiet.
+The file is a public promise. It does not hold the merge button in place. In the VS Code case, a clear written rule was still bypassed three days after the fix was merged. What the file does give a contributor is a sentence they can point to when a report goes quiet.
 
 ### When to use it, and who uses it
 
@@ -248,7 +248,7 @@ Mention @your-reviewer on the issue or pull request. Replace @your-reviewer with
 
 ### Before and after
 
-**Before.** There is no statement. The report says "dropdown broken for a11y" and names no screen reader. Sam cannot tell whether the project wants a VoiceOver pass or a same-day merge. The outside contributor on Bootstrap's dialog focus fix waited about eleven months. A written reply aim would have given them a sentence to quote. The VS Code case shows the limit of that sentence: the closure rule was already written, and someone else closed the report the same day.
+**Before.** There is no statement. The report says "dropdown broken for a11y" and names no screen reader. Sam cannot tell whether the project wants a VoiceOver pass or a same-day merge. The outside contributor on Bootstrap's dialog focus fix waited about eleven months. A written reply aim would have given them a sentence to quote. The VS Code case shows the limit of that sentence: the closure rule was already written, and someone else closed the report three days after the fix was merged.
 
 **After.** The report names VoiceOver on iPhone and the task. Sam can see who is able to listen, and can see that a TalkBack claim would be false. The reporter has a 14-day aim to ask about if the thread goes quiet.
 
@@ -378,7 +378,7 @@ Same invented fix, from report to merge.
 
 `ACCESSIBILITY.md` is the promise. The template is the promise applied to this fix. `a11y-signals.yml` is what the team can check today.
 
-Someone in a hurry can still merge. The VS Code report had a written rule and was closed by the wrong person the same day. The files make that skip visible. A pull request left on "Not yet" is the situation the case study describes for Bootstrap's one-time-password change: accepting it means choosing to skip the check, in public.
+Someone in a hurry can still merge. The VS Code report had a written rule and was closed by the wrong person three days after the fix was merged. The files make that skip visible. A pull request left on "Not yet" is the situation the case study describes for Bootstrap's one-time-password change: accepting it means choosing to skip the check, in public.
 
 ## Quick-start checklist
 
