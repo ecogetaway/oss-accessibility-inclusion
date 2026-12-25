@@ -53,11 +53,13 @@ Optional share graphic for posts/talks: [`docs/images/a11y-scoreboard.svg`](docs
 
 | Priority | Action |
 | --- | --- |
-| **1. Primary** | Steal the [accessibility PR template](.github/PULL_REQUEST_TEMPLATE/accessibility.md) for your next a11y contribution (or paste it into an existing PR description) |
+| **1. Primary** | Steal the [accessibility PR template](draft-templates/pull_request_template.md) for your next a11y contribution (or paste it into an existing PR description) |
 | **2. Secondary** | Add [`ACCESSIBILITY.md`](ACCESSIBILITY.md) to your project so contributors know your conformance target and how to test |
 | **3. Then** | [Tell us what broke or helped](https://github.com/ecogetaway/oss-accessibility-inclusion/issues/new/choose) — maintainer and contributor feedback reshapes the rubric |
 
 The research (scoreboard + case studies) is here so you can see *why* the template asks for AT evidence. The template is the thing to use tomorrow.
+
+The [Three Tools guide](docs/three-tools-guide.md) explains the PR template, `ACCESSIBILITY.md` and `a11y-signals.yml` in plain language, with an example and copies ready to adapt.
 
 Please do **not** ask people to star the repo. The useful signal is a template trial or a scored disagreement with a case study.
 
@@ -140,11 +142,13 @@ Case study write-ups live in [`case-studies/`](case-studies/). The scoring check
 
 ## Reusable Templates
 
-Drop-in files any project can adopt today (same links as [Try this first](#try-this-first)):
+Start with the [Three Tools guide](docs/three-tools-guide.md). Its three short example files are in [`draft-templates/`](draft-templates/): a [PR template](draft-templates/pull_request_template.md), an [`ACCESSIBILITY.md`](draft-templates/ACCESSIBILITY.md) and an [`a11y-signals.yml`](draft-templates/a11y-signals.yml). Replace the invented project details before using them.
+
+The fuller versions maintained with this research:
 
 - [`ACCESSIBILITY.md`](ACCESSIBILITY.md) — project accessibility statement: scope, conformance target, testing expectations, known limitations, contact path.
 - [`.github/ISSUE_TEMPLATE/accessibility.yml`](.github/ISSUE_TEMPLATE/accessibility.yml) — structured accessibility issue form.
-- [`.github/PULL_REQUEST_TEMPLATE/accessibility.md`](.github/PULL_REQUEST_TEMPLATE/accessibility.md) — **primary CTA** — a11y PR template with user impact, WCAG mapping, AT verification, and a non-expert reviewer checklist.
+- [`.github/PULL_REQUEST_TEMPLATE/accessibility.md`](.github/PULL_REQUEST_TEMPLATE/accessibility.md) — longer a11y PR template with user impact, WCAG mapping, AT verification, and a non-expert reviewer checklist.
 - [`templates/CONTRIBUTING-accessibility-section.md`](templates/CONTRIBUTING-accessibility-section.md) — accessibility section to paste into your own project's `CONTRIBUTING.md`.
 - [`signals/a11y-signals.schema.yml`](signals/a11y-signals.schema.yml) — draft machine-readable posture file (analogous to CODEOWNERS); examples in [`signals/examples/`](signals/examples/).
 
@@ -178,6 +182,7 @@ Contributors with disabilities are welcome. If an accommodation would help with 
     ├── case-studies/
     ├── signals/
     ├── templates/               (drop-in files for your own project)
+    ├── draft-templates/         (example files from the Three Tools guide)
     └── .github/
         ├── ISSUE_TEMPLATE/accessibility.yml
         └── PULL_REQUEST_TEMPLATE/accessibility.md

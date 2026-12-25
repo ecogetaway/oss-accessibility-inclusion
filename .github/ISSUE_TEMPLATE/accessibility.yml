@@ -100,7 +100,7 @@ body:
     id: wcag
     attributes:
       label: Related WCAG success criteria
-      description: Name the closest success criterion even if the mapping isn't exact — this is the single strongest predictor of whether a report gets a substantive review. If genuinely unsure, write "unsure" rather than leaving it blank.
+      description: Name the closest success criterion, even if the mapping isn't exact. It tells a reviewer which rule to check against. If genuinely unsure, write "unsure" rather than leaving it blank.
       placeholder: e.g. 1.3.1 Info and Relationships; 2.1.1 Keyboard; 4.1.2 Name, Role, Value
     validations:
       required: true
@@ -145,7 +145,7 @@ body:
     id: at_verified
     attributes:
       label: Verified with assistive technology?
-      description: Was this barrier actually observed using real AT (not just inferred from code or automated scan output)? Case-study evidence in this repo shows this field, more than a WCAG citation, predicts whether a report gets a substantive review.
+      description: Was this barrier actually observed using real AT (not just inferred from code or automated scan output)? In this repo's seven case studies, recorded testing evidence, more than a WCAG citation, was the clearest difference between better- and worse-reviewed pull requests.
       options:
         - "Yes — observed directly with AT (name it below)"
         - "No — inferred from code, DOM, or automated scan only"
