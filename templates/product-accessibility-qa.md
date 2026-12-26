@@ -2,6 +2,8 @@
 
 **Version 0.1, draft.** No product team has tried it yet. If you use it, please [tell us what worked and what did not](https://github.com/ecogetaway/oss-accessibility-inclusion/issues/new/choose).
 
+![Product accessibility QA in five parts: the change, the checks, the human check by a second person, the score out of 12, and the decision. The four decisions are not ready, needs a human check, ready with follow-ups, and ready.](../docs/images/product-qa-overview.svg)
+
 Use one copy for each change that people will see, hear or operate: a new feature, a redesign or a bug fix. It answers two questions:
 
 1. **Can this change go out?** That is the decision.
@@ -21,6 +23,7 @@ The six questions come from the [review rubric](../review-rubric.md) in our open
 | Screens or steps affected | |
 | Person responsible for the change | |
 | Planned release date | |
+| Accessibility target, such as WCAG 2.2 AA | |
 
 **Does it affect anything a person sees, hears or operates?** Yes / No
 
@@ -34,15 +37,16 @@ Write **Pass**, **Fail**, **Not checked** or **Does not apply**. Never leave a b
 |:--------------------------------------------|:-------------|:------------------------------|
 | **Keyboard.** Every step can be completed without a mouse, and focus never gets stuck. | | |
 | **Focus.** You can always see where you are, and the order makes sense. | | |
-| **Names.** Every button, link and field has a name that says what it does. | | |
-| **Contrast.** Text and controls meet the contrast level you have chosen. | | |
+| **Names.** Every button, link and field has a name that says what it does, and images that carry meaning have a text description. | | |
+| **Contrast.** Text and controls meet the contrast level in your target. | | |
 | **Zoom.** At 200% text size and at 400% zoom, nothing is lost or cut off. | | |
 | **Errors.** Mistakes are explained in words, not by colour alone. | | |
 | **Movement and time.** Motion can be reduced, and time limits can be extended. | | |
+| **Sound and video.** Video has captions, and nothing depends on sound alone. | | |
 | **Automated scan.** Name the tool and version, and list what it found. | | |
 | **Screen reader or real device.** A person completed the task with it. | | |
 
-An automated scan or a bot can help with the first eight rows. The last row needs a person.
+An automated scan or a bot can help with every row except the last, which needs a person. These are basic checks, not a full WCAG review.
 
 ## Part 3. The human check
 
@@ -66,7 +70,7 @@ Score only what is written down. If it is not in the record, it scores 0, even i
 |:----------------|:----------------|:--------------------|:----------------------|:-----|
 | **1. User impact.** Who was affected, and what could they not do? | Not stated | The people or the task, but not both | Both are named | |
 | **2. Accessibility rule.** Which WCAG rule does this relate to? | None named | WCAG is mentioned, but no specific rule | The rule's number and name | |
-| **3. Test evidence.** Was it tried with a real screen reader or device? | No, or only automated or bot checks | Tried, but a detail is missing, or not repeated after the fix | A second person recorded the tool, version and result before release | |
+| **3. Test evidence.** Was it tried with a real screen reader or device? | No, or only automated or bot checks | Tried, but a detail is missing, or only by the person who made the change, or not on the final version before release | Before release, a second person tried the final version and recorded the tool or device, the version and the result | |
 | **4. Reviewer.** Did a reviewer look at the accessibility claim? | No review, or approval only | Some useful questions or comments | They tested it, or examined the claim closely | |
 | **5. Direct language.** Are the affected people named? | Only "accessibility" | Named once or loosely | Named clearly, such as "NVDA users" | |
 | **6. Clear outcome.** Would a newcomer know what was decided and why? | No | Partly | Yes, including anything left open | |
