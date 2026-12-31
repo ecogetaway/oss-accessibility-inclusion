@@ -35,7 +35,7 @@ The August study scored seven accessibility PRs across Bootstrap, MUI, VS Code a
 | [Bootstrap #42539](case-studies/bootstrap-pr42539.md) | Semantics / reading order | 6/12 |
 | [Bootstrap #41607](case-studies/bootstrap-pr41607.md) | Stalled 11 months, closed unmerged | 4/12 |
 | [Storybook #35321](case-studies/storybook-pr35321.md) | Accessibility × i18n | 4/12 |
-| [django-filer #1653](case-studies/django-filer-pr1653.md) | Complex widget interaction | 4/12 |
+| [django-filer #1653](case-studies/django-filer-pr1653.md) (scored by an AI agent) | Complex widget interaction | 4/12 |
 
 The original seven scores range from 4 to 9. No case reaches the 10–12 band the rubric describes as normal for an accessibility-mature project. The django-filer case documents a scoring question about WCAG citations in code comments.
 
