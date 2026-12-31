@@ -29,6 +29,7 @@ Seven real accessibility PRs across Bootstrap, MUI, VS Code, and Storybook, each
 | Case study | Category | Score |
 | --- | --- | --- |
 | [MUI #48572](case-studies/mui-material-ui-pr48572.md) | AT-specific behavior | **9/12** |
+| [Fluent UI #36643](case-studies/fluentui-pr36643.md) | Complex widget interaction | **9/12** |
 | [VS Code #324192](case-studies/vscode-pr324192.md) | Contrast / theming | **8/12** |
 | [Bootstrap #42500](case-studies/bootstrap-pr42500.md) | Complex widget interaction | 7/12 |
 | [Bootstrap #42524](case-studies/bootstrap-pr42524.md) | Follow-up defect after an unreviewed merge | 7/12 |
