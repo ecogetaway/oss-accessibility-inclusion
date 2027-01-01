@@ -38,7 +38,6 @@ Seven real accessibility PRs across Bootstrap, MUI, VS Code, and Storybook, each
 
 No case reaches the 10–12 band the rubric describes as normal for an accessibility-mature project. The range is 4 to 9, across four of the best-resourced front-end projects in open source.
 
-**Using the rubric on a product?** Try the [draft product QA version](templates/product-accessibility-qa.md): the same six questions, with basic checks and a release decision. No product team has tried it yet.
 
 _The [Bootcamp write-up](https://medium.com/design-bootcamp/can-your-project-actually-review-an-accessibility-contribution-15d055e24eb1) draws on six of these seven cases — the set that carries the argument — and cites the pre-revision scores. Three scores changed in the re-verification pass of 29 July 2026, and a fourth on 4 August, including VS Code #324192, reduced from 11/12 to 8/12 because the original scoring credited the upstream process for criteria the record did not evidence. Where the article and this repository differ, the repository is current._
 
