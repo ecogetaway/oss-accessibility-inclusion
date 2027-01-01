@@ -24,7 +24,7 @@ _Built with AI-assisted drafting and research; every factual claim is independen
 
 ## The Findings, First
 
-The August study scored seven accessibility PRs across Bootstrap, MUI, VS Code and Storybook. The table includes a later django-filer case scored with the same [six-criterion review rubric](review-rubric.md).
+Eight real accessibility PRs across Bootstrap, MUI, VS Code, Storybook and django-filer, each scored 0–12 against a [six-criterion review rubric](review-rubric.md):
 
 | Case study | Category | Score |
 | --- | --- | --- |
@@ -37,7 +37,7 @@ The August study scored seven accessibility PRs across Bootstrap, MUI, VS Code a
 | [Storybook #35321](case-studies/storybook-pr35321.md) | Accessibility × i18n | 4/12 |
 | [django-filer #1653](case-studies/django-filer-pr1653.md) (scored by an AI agent) | Complex widget interaction | 4/12 |
 
-The original seven scores range from 4 to 9. No case reaches the 10–12 band the rubric describes as normal for an accessibility-mature project. The django-filer case documents a scoring question about WCAG citations in code comments.
+No case reaches the 10–12 band the rubric describes as normal for an accessibility-mature project. The range is 4 to 9.
 
 **Using the rubric on a product?** Try the [draft product QA version](templates/product-accessibility-qa.md): the same six questions, with basic checks and a release decision. No product team has tried it yet.
 
