@@ -24,7 +24,7 @@ _Built with AI-assisted drafting and research; every factual claim is independen
 
 ## The Findings, First
 
-Seven real accessibility PRs across Bootstrap, MUI, VS Code, and Storybook, each scored 0–12 against a [six-criterion review rubric](review-rubric.md):
+Eight real accessibility PRs across Bootstrap, MUI, VS Code, Storybook and django-filer, each scored 0–12 against a [six-criterion review rubric](review-rubric.md):
 
 | Case study | Category | Score |
 | --- | --- | --- |
@@ -35,14 +35,15 @@ Seven real accessibility PRs across Bootstrap, MUI, VS Code, and Storybook, each
 | [Bootstrap #42539](case-studies/bootstrap-pr42539.md) | Semantics / reading order | 6/12 |
 | [Bootstrap #41607](case-studies/bootstrap-pr41607.md) | Stalled 11 months, closed unmerged | 4/12 |
 | [Storybook #35321](case-studies/storybook-pr35321.md) | Accessibility × i18n | 4/12 |
+| [django-filer #1653](case-studies/django-filer-pr1653.md) (scored by an AI agent) | Complex widget interaction | 4/12 |
 
-No case reaches the 10–12 band the rubric describes as normal for an accessibility-mature project. The range is 4 to 9, across four of the best-resourced front-end projects in open source.
+No case reaches the 10–12 band the rubric describes as normal for an accessibility-mature project. The range is 4 to 9.
 
 **Using the rubric on a product?** Try the [draft product QA version](templates/product-accessibility-qa.md): the same six questions, with basic checks and a release decision. No product team has tried it yet.
 
-_The [Bootcamp write-up](https://medium.com/design-bootcamp/can-your-project-actually-review-an-accessibility-contribution-15d055e24eb1) draws on six of these seven cases — the set that carries the argument — and cites the pre-revision scores. Three scores changed in the re-verification pass of 29 July 2026, and a fourth on 4 August, including VS Code #324192, reduced from 11/12 to 8/12 because the original scoring credited the upstream process for criteria the record did not evidence. Where the article and this repository differ, the repository is current._
+_The [Bootcamp write-up](https://medium.com/design-bootcamp/can-your-project-actually-review-an-accessibility-contribution-15d055e24eb1) draws on six of the original seven cases — the set that carries the argument — and cites the pre-revision scores. Three scores changed in the re-verification pass of 29 July 2026, and a fourth on 4 August, including VS Code #324192, reduced from 11/12 to 8/12 because the original scoring credited the upstream process for criteria the record did not evidence. Where the article and this repository differ, the repository is current._
 
-Four findings the scores surface — full synthesis in [signals/review-patterns-v0.2.md](signals/review-patterns-v0.2.md):
+Four findings from the [original seven-case synthesis](signals/review-patterns-v0.2.md) follow.
 
 1. **Verification evidence — not WCAG citation — is the clearest difference between better- and worse-reviewed pull requests in the seven cases.** The PR with the best standards work in the corpus, reasoning about two success criteria and anchoring four, scored 7/12 and merged with interaction defects that surfaced within a week. The PR citing no criterion at all scored 9/12, because a reviewer opened it with VoiceOver first.
 2. **The most heavily reviewed PR still scored among the lowest.** Storybook #35321 drew nine actionable comments across three automated reviews, finding four genuine defects in how the fix propagated, and ships four automated test surfaces asserting the resulting attribute. Nobody established what a screen reader announces afterwards — the test environment has no assistive technology in it. Code review and automated testing are not accessibility verification.
