@@ -5,6 +5,7 @@ Each file is a structured review of one accessibility pull request, scored again
 | Case study | Category | Score |
 | --- | --- | --- |
 | [mui-material-ui-pr48572.md](mui-material-ui-pr48572.md) | AT-specific behavior | 9/12 |
+| [fluentui-pr36643.md](fluentui-pr36643.md) | Complex widget interaction | 9/12 |
 | [vscode-pr324192.md](vscode-pr324192.md) | Contrast / theming | 8/12 |
 | [bootstrap-pr42500.md](bootstrap-pr42500.md) | Complex widget interaction | 7/12 |
 | [bootstrap-pr42524.md](bootstrap-pr42524.md) | Complex widget interaction (follow-up defect) | 7/12 |
