@@ -13,6 +13,8 @@ Complex widget interaction
 - Days open: 52
 - Linked issue: [ADO #39651](https://dev.azure.com/microsoftdesign/fluent-ui/_workitems/edit/39651/) (Microsoft internal; issue-open date not public in the GitHub thread)
 ## Rubric Scores
+*Note: Scores were AI suggested and then checked by the contributor against the PR record.*
+
 | Criterion | Score (0–2) | Justification |
 | --- | --- | --- |
 | User impact stated | 2 | The review thread names the affected users and missed task: "From the description, it sounds like the issue is that `announcement(newValue)` runs in the navigation handler, before the destination page has rendered, so screen-reader users can miss the new step." ([dmytrokirpa, 2026-10-13](https://github.com/microsoft/fluentui/pull/36643#issuecomment-6143344132)). The PR body also explains the timing problem: "This could announce a new step before its content was committed..." ([PR body](https://github.com/microsoft/fluentui/pull/36643)). |
